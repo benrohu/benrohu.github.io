@@ -77,6 +77,7 @@
     margin-bottom: 32px;
   }
   main section { margin-bottom: clamp(64px, 8vw, 112px); }
+  main > section.wrap { margin-bottom: clamp(64px, 8vw, 112px); }
 
   /* ---------- Project grid ---------- */
   .grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 48px 32px; }
@@ -92,6 +93,11 @@
   .card .more { display: inline-block; margin-top: 10px; font-size: 15px; color: var(--blue); text-decoration: underline; text-underline-offset: 2px; }
   .card:hover h3, .card:focus-visible h3 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
   .card:hover .pic img { opacity: 0.92; }
+  .card.wide { grid-column: 1 / -1; display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px 40px; align-items: center; }
+  .card.wide .pic { aspect-ratio: 3 / 2; margin-bottom: 0; }
+  .card.wide h3 { font-size: clamp(30px, 3.4vw, 42px); }
+  .card.wide p { font-size: 17px; }
+  .tag { display: inline-block; font-size: 13px; font-weight: 600; color: var(--red); border: 1.5px solid var(--red); padding: 1px 8px; margin-bottom: 10px; }
 
   /* ---------- Lists ---------- */
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
@@ -144,6 +150,7 @@
   @media (max-width: 1000px) {
     .grid { grid-template-columns: 1fr 1fr; }
     .card, .card.big { grid-column: span 1; }
+    .card.wide { grid-column: 1 / -1; grid-template-columns: 1fr; }
     .card.big .pic { aspect-ratio: 4 / 3; }
     .card.big h3 { font-size: 26px; }
     .detail-body { grid-template-columns: 1fr; }
@@ -190,7 +197,7 @@
         <div class="where">Drivetrain sub-team, September 2025 to now</div>
       </div>
       <div>
-        <p>A 100+ student team that designs and builds an electric formula-style race car for the international FSAE competition. I'm on the drivetrain sub-team, where I work on the cooling system. I redesigned the cooling loops, made the coolant catch can, and I'm now testing both loops on the bench and on the car.</p>
+        <p>A 100+ student team that designs and builds an electric formula-style race car for the international FSAE competition. I'm on the drivetrain sub-team, where I work on the cooling system. I redesigned the cooling loops, made the coolant catch can, and I'm now designing an in-line fill valve to replace our swirl pots.</p>
         <a href="#formula-electric">Read more</a>
       </div>
     </div>
@@ -203,17 +210,18 @@
       Formula Electric: fe-car.jpg (2400 x 1143 banner), fe-team.jpg, fe-shop.jpg
       Cooling:        cooling-car.jpg (card cover), cooling-loop.jpg, cooling-radiator.jpg
       Catch can:      catch-can.jpg, catch-can-cad.jpg, catch-can-chassis.jpg
+      Fill valve:     fill-valve.jpg (card cover), fill-valve-modes.jpg, fill-valve-render.jpg, fill-valve-section.jpg
+      Mill:           mill.jpg, mill-back.jpg
       Harmonic drive: harmonic-drive.jpg, harmonic-drive-exploded.png, flexspline.jpg
-      Pen plotter:    pen-plotter.jpg, pen-plotter-cad.png
       VEX robot:      vex-robot.jpg, vex-robot-cad.png
     Photos that aren't uploaded are hidden automatically.
   -->
 
   <section id="projects" class="wrap">
-    <h2>Projects</h2>
+    <h2>Formula Electric projects</h2>
     <div class="grid">
 
-      <a class="card big" href="#cooling">
+      <a class="card" href="#cooling">
         <div class="pic"><img src="images/cooling-car.jpg" alt="" onerror="this.remove()"></div>
         <h3>Drivetrain cooling system redesign</h3>
         <div class="where">UBC Formula Electric, 2025</div>
@@ -221,7 +229,7 @@
         <span class="more">Read more</span>
       </a>
 
-      <a class="card big" href="#catch-can">
+      <a class="card" href="#catch-can">
         <div class="pic"><img src="images/catch-can.jpg" alt="" onerror="this.remove()"></div>
         <h3>Coolant catch can</h3>
         <div class="where">UBC Formula Electric, 2026</div>
@@ -229,7 +237,33 @@
         <span class="more">Read more</span>
       </a>
 
-      <a class="card" href="#harmonic-drive">
+      <a class="card" href="#fill-valve">
+        <div class="pic"><img src="images/fill-valve.jpg" alt="" onerror="this.remove()"></div>
+        <h3>In-line fill valve</h3>
+        <div class="where">UBC Formula Electric, 2026, in progress</div>
+        <p>A machined polypropylene valve that replaces our swirl pots and lets us fill the cooling loops completely, with no air left in them.</p>
+        <span class="more">Read more</span>
+      </a>
+
+    </div>
+  </section>
+
+  <section id="personal" class="wrap">
+    <h2>Personal projects</h2>
+    <div class="grid">
+
+      <a class="card wide" href="#mill">
+        <div class="pic"><img src="images/mill.jpg" alt="" onerror="this.remove()"></div>
+        <div>
+          <span class="tag">In progress</span>
+          <h3>Mini CNC mill</h3>
+          <div class="where">Personal project, 2026</div>
+          <p>A small CNC milling machine for wood and plastic, with an aluminum extrusion and waterjet-cut sheet metal frame, lead screw axes driven by NEMA 17 steppers, and a router as the spindle. Some parts are reused from an old 3D printer.</p>
+          <span class="more">Read more</span>
+        </div>
+      </a>
+
+      <a class="card big" href="#harmonic-drive">
         <div class="pic"><img src="images/harmonic-drive.jpg" alt="" onerror="this.remove()"></div>
         <h3>3D-printed harmonic drive</h3>
         <div class="where">Personal project, 2026</div>
@@ -237,15 +271,7 @@
         <span class="more">Read more</span>
       </a>
 
-      <a class="card" href="#pen-plotter">
-        <div class="pic"><img src="images/pen-plotter.jpg" alt="" onerror="this.remove()"></div>
-        <h3>Pen plotter</h3>
-        <div class="where">Personal project, in progress</div>
-        <p>A stepper-driven X–Y plotter with rack-and-pinion axes that will turn images into drawings.</p>
-        <span class="more">Read more</span>
-      </a>
-
-      <a class="card" href="#vex">
+      <a class="card big" href="#vex">
         <div class="pic"><img src="images/vex-robot.jpg" alt="" onerror="this.remove()"></div>
         <h3>VEX High Stakes robot</h3>
         <div class="where">Robotics club, 2024–25</div>
@@ -306,7 +332,8 @@
         <h4>What I've worked on</h4>
         <p><a href="#cooling">Cooling system redesign.</a> I found that the old single cooling loop had a high pressure drop and put the inverters at risk of overheating, so I split it into separate motor and inverter loops. That also took the car from three pumps to two.</p>
         <p><a href="#catch-can">Coolant catch can.</a> I designed and made the rules-required catch can, and an FSAE technical judge called it the most compliant one they inspected.</p>
-        <p><b>Testing.</b> I'm now validating flow rate, pressure drop and temperature for both loops with benchtop and on-car testing.</p>
+        <p><a href="#fill-valve">In-line fill valve.</a> I'm designing a machined valve to replace our swirl pots, so we can fill the loops completely and get all of the air out.</p>
+        <p><b>Testing.</b> I'm also validating flow rate, pressure drop and temperature for both loops with benchtop and on-car testing.</p>
       </div>
       <div class="photos">
         <figure><img src="images/fe-car_og.jpg" alt="UBC Formula Electric car" onerror="this.closest('figure').remove()"><figcaption>Car 6 - Hexray</figcaption></figure>
@@ -365,7 +392,60 @@
         <figure><img src="images/catch-can-chassis.jpg" alt="Catch can CAD placed in the chassis" onerror="this.closest('figure').remove()"><figcaption>Placed in the chassis CAD.</figcaption></figure>
       </div>
     </div>
-    <div class="detail-foot"><a href="#cooling">Previous: Cooling system redesign</a><a href="#harmonic-drive">Next: Harmonic drive</a></div>
+    <div class="detail-foot"><a href="#cooling">Previous: Cooling system redesign</a><a href="#fill-valve">Next: In-line fill valve</a></div>
+  </div>
+</dialog>
+
+<dialog id="fill-valve" aria-labelledby="fill-valve-t">
+  <div class="detail">
+    <div class="detail-top">
+      <div><h3 id="fill-valve-t">In-line fill valve</h3><div class="where">UBC Formula Electric, 2026, in progress</div></div>
+      <button class="close" type="button">Close</button>
+    </div>
+    <div class="detail-body">
+      <div class="detail-text">
+        <h4>Problem</h4>
+        <p>Our cooling loops use swirl pots for filling and for getting air out of the coolant. I'm designing this valve to replace them, so we can fill each loop completely and remove all of the air while we do it.</p>
+        <h4>How it works</h4>
+        <p>The valve sits in-line in the loop, with two extra ports on top for filling. It's used in three stages:</p>
+        <p><b>Start of filling.</b> Coolant goes in through a top port and out the side into the loop.</p>
+        <p><b>End of filling.</b> Coolant keeps coming in through the top while the loop flows back through the valve, and air and extra coolant leave through the other top port.</p>
+        <p><b>Running on the car.</b> Coolant just passes straight through, side to side.</p>
+        <h4>Manufacturing</h4>
+        <p>It will be machined out of polypropylene, and I designed it with manufacturability as a main focus.</p>
+        <p class="note">Still in progress. The design is done in SolidWorks and hasn't been machined yet.</p>
+      </div>
+      <div class="photos">
+        <figure><img src="images/fill-valve-modes.jpg" alt="Flow through the valve in each stage" onerror="this.closest('figure').remove()"><figcaption>Flow through the valve. Left to right: start of filling, end of filling, running on the car.</figcaption></figure>
+        <figure><img src="images/fill-valve-render.jpg" alt="Fill valve CAD render" onerror="this.closest('figure').remove()"><figcaption>SolidWorks model.</figcaption></figure>
+        <figure><img src="images/fill-valve-section.jpg" alt="Fill valve section views" onerror="this.closest('figure').remove()"><figcaption>Section views.</figcaption></figure>
+      </div>
+    </div>
+    <div class="detail-foot"><a href="#catch-can">Previous: Coolant catch can</a><a href="#mill">Next: Mini CNC mill</a></div>
+  </div>
+</dialog>
+
+<dialog id="mill" aria-labelledby="mill-t">
+  <div class="detail">
+    <div class="detail-top">
+      <div><h3 id="mill-t">Mini CNC mill</h3><div class="where">Personal project, 2026, in progress</div></div>
+      <button class="close" type="button">Close</button>
+    </div>
+    <div class="detail-body">
+      <div class="detail-text">
+        <h4>Goal</h4>
+        <p>A small CNC milling machine for cutting wood and plastic. Soft metals would be a bonus but aren't a requirement. I'm reusing parts from an old Ender 3 V3 SE 3D printer, along with waterjet-cut sheet metal and some new parts.</p>
+        <h4>Design</h4>
+        <p>The frame is all aluminum extrusion and sheet metal, a new design rather than the printer's frame. Each axis runs on a lead screw driven by a NEMA 17 stepper.</p>
+        <p>For the spindle I'm using a Kobalt router I already own. I tested it and it has a soft start, so it runs at full speed without a separate speed controller. On the Z axis I'm planning to use constant force springs to counterbalance the router's weight and take load off the motor. An e-stop shuts down both the router and the machine.</p>
+        <p class="note">Still in progress. I'm currently working on the design in SolidWorks.</p>
+      </div>
+      <div class="photos">
+        <figure><img src="images/mill.jpg" alt="Mini CNC mill CAD, front" onerror="this.closest('figure').remove()"><figcaption>SolidWorks model, front.</figcaption></figure>
+        <figure style="grid-column: 1 / -1"><img src="images/mill-back.jpg" alt="Mini CNC mill CAD, back" onerror="this.closest('figure').remove()"><figcaption>SolidWorks model, back.</figcaption></figure>
+      </div>
+    </div>
+    <div class="detail-foot"><a href="#fill-valve">Previous: In-line fill valve</a><a href="#harmonic-drive">Next: Harmonic drive</a></div>
   </div>
 </dialog>
 
@@ -390,31 +470,7 @@
         <figure><img src="images/flexspline.jpg" alt="Flexspline iterations" onerror="this.closest('figure').remove()"><figcaption>Flexspline iterations.</figcaption></figure>
       </div>
     </div>
-    <div class="detail-foot"><a href="#catch-can">Previous: Coolant catch can</a><a href="#pen-plotter">Next: Pen plotter</a></div>
-  </div>
-</dialog>
-
-<dialog id="pen-plotter" aria-labelledby="pen-plotter-t">
-  <div class="detail">
-    <div class="detail-top">
-      <div><h3 id="pen-plotter-t">Pen plotter</h3><div class="where">Personal project, July 2026 to now</div></div>
-      <button class="close" type="button">Close</button>
-    </div>
-    <div class="detail-body">
-      <div class="detail-text">
-        <h4>Design</h4>
-        <p>A two-axis plotter driven by stepper motors through rack-and-pinion gearing, which turns the motors' rotation into precise X–Y movement. I designed it in SolidWorks.</p>
-        <h4>Build</h4>
-        <p>Most parts are 3D-printed. I went through a few rounds of tolerance changes before both axes ran smoothly.</p>
-        <p class="note">Still in progress. I'm writing the motor control firmware and the code that turns an image into a toolpath.</p>
-        <!-- When the code is on GitHub: <p><a href="https://github.com/benrohu/pen-plotter">Code on GitHub</a></p> -->
-      </div>
-      <div class="photos">
-        <figure><img src="images/pen-plotter.jpg" alt="Pen plotter" onerror="this.closest('figure').remove()"><figcaption>Plotter mechanism.</figcaption></figure>
-        <figure><img src="images/pen-plotter-cad.png" alt="Pen plotter CAD" onerror="this.closest('figure').remove()"><figcaption>SolidWorks model.</figcaption></figure>
-      </div>
-    </div>
-    <div class="detail-foot"><a href="#harmonic-drive">Previous: Harmonic drive</a><a href="#vex">Next: VEX robot</a></div>
+    <div class="detail-foot"><a href="#mill">Previous: Mini CNC mill</a><a href="#vex">Next: VEX robot</a></div>
   </div>
 </dialog>
 
@@ -436,7 +492,7 @@
         <figure><img src="images/vex-robot-cad.png" alt="VEX robot CAD" onerror="this.closest('figure').remove()"><figcaption>Robot CAD.</figcaption></figure>
       </div>
     </div>
-    <div class="detail-foot"><a href="#pen-plotter">Previous: Pen plotter</a><span></span></div>
+    <div class="detail-foot"><a href="#harmonic-drive">Previous: Harmonic drive</a><span></span></div>
   </div>
 </dialog>
 
