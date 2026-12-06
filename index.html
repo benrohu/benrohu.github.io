@@ -84,7 +84,7 @@
   .card { grid-column: span 2; text-decoration: none; color: var(--ink); display: block; }
   .card.big { grid-column: span 3; }
   .card .pic { background: var(--mist); aspect-ratio: 4 / 3; overflow: hidden; margin-bottom: 14px; }
-  .card.big .pic { aspect-ratio: 2400 / 1143; }
+  .card.big .pic { aspect-ratio: 4 / 3; }
   .card .pic img { width: 100%; height: 100%; object-fit: cover; }
   .card h3 { font-size: 26px; font-stretch: 75%; font-weight: 700; line-height: 1.15; margin-bottom: 4px; }
   .card.big h3 { font-size: 32px; }
@@ -212,8 +212,8 @@
       Catch can:      catch-can.jpg, catch-can-cad.jpg, catch-can-chassis.jpg
       Fill valve:     fill-valve.jpg (card cover), fill-valve-modes.jpg, fill-valve-render.jpg, fill-valve-section.jpg
       Mill:           mill.jpg, mill-back.jpg
-      Harmonic drive: harmonic-drive.jpg, harmonic-drive-exploded.png, flexspline.jpg
-      VEX robot:      vex-robot.jpg, vex-robot-cad.png
+      Harmonic drive: harmonic-drive-cover.jpg, harmonic-drive-exploded.jpg, harmonic-drive-cad.jpg
+      VEX robot:      vex-robot-cover.jpg (card cover), vex-robot.jpg, vex-robot-2.jpg, vex-robot-3.jpg
     Photos that aren't uploaded are hidden automatically.
   -->
 
@@ -264,7 +264,7 @@
       </a>
 
       <a class="card big" href="#harmonic-drive">
-        <div class="pic"><img src="images/harmonic-drive.jpg" alt="" onerror="this.remove()"></div>
+        <div class="pic"><img src="images/harmonic-drive-cover.jpg" alt="" onerror="this.remove()"></div>
         <h3>3D-printed harmonic drive</h3>
         <div class="where">Personal project, 2026</div>
         <p>A 50:1 gearbox for a NEMA 17 stepper with near-zero backlash that holds position unpowered.</p>
@@ -272,7 +272,7 @@
       </a>
 
       <a class="card big" href="#vex">
-        <div class="pic"><img src="images/vex-robot.jpg" alt="" onerror="this.remove()"></div>
+        <div class="pic"><img src="images/vex-robot-cover.jpg" alt="" onerror="this.remove()"></div>
         <h3>VEX High Stakes robot</h3>
         <div class="where">Robotics club, 2024–25</div>
         <p>Designed the full robot and built the first prototype. It won the Design Award at PYRS.</p>
@@ -465,9 +465,9 @@
         <p>The first prototype's flexspline deflected too much and didn't mesh properly. I traced that to its geometry and material, then fixed it with small geometry changes and a more flexible, fatigue-resistant filament.</p>
       </div>
       <div class="photos">
-        <figure><img src="images/harmonic-drive.jpg" alt="Harmonic drive gearbox" onerror="this.closest('figure').remove()"><figcaption>Assembled gearbox on a NEMA 17.</figcaption></figure>
-        <figure><img src="images/harmonic-drive-exploded.png" alt="Exploded CAD view" onerror="this.closest('figure').remove()"><figcaption>Exploded view.</figcaption></figure>
-        <figure><img src="images/flexspline.jpg" alt="Flexspline iterations" onerror="this.closest('figure').remove()"><figcaption>Flexspline iterations.</figcaption></figure>
+        <figure><img src="images/harmonic-drive-cover.jpg" alt="Harmonic drive gearbox" onerror="this.closest('figure').remove()"><figcaption>Printed gearbox on a NEMA 17.</figcaption></figure>
+        <figure><img src="images/harmonic-drive-exploded.jpg" alt="Exploded CAD view" onerror="this.closest('figure').remove()"><figcaption>Exploded view.</figcaption></figure>
+        <figure><img src="images/harmonic-drive-cad.jpg" alt="Assembled CAD model" onerror="this.closest('figure').remove()"><figcaption>SolidWorks model.</figcaption></figure>
       </div>
     </div>
     <div class="detail-foot"><a href="#mill">Previous: Mini CNC mill</a><a href="#vex">Next: VEX robot</a></div>
@@ -488,8 +488,9 @@
         <p>The team then refined and rebuilt it for competition. At the PYRS Robotics Competition we won the Design Award, which is judged on the robot, the subsystem presentation and the design documentation. We also placed first of 60 in qualifying and reached the quarterfinals.</p>
       </div>
       <div class="photos">
-        <figure><img src="images/vex-robot.jpg" alt="VEX High Stakes robot" onerror="this.closest('figure').remove()"><figcaption>Competition robot.</figcaption></figure>
-        <figure><img src="images/vex-robot-cad.png" alt="VEX robot CAD" onerror="this.closest('figure').remove()"><figcaption>Robot CAD.</figcaption></figure>
+        <figure><img src="images/vex-robot.jpg" alt="VEX High Stakes robot on the field" onerror="this.closest('figure').remove()"><figcaption>Competition robot on the field.</figcaption></figure>
+        <figure><img src="images/vex-robot-2.jpg" alt="VEX robot holding a ring" onerror="this.closest('figure').remove()"><figcaption>Holding a ring.</figcaption></figure>
+        <figure><img src="images/vex-robot-3.jpg" alt="VEX robot with a mobile goal" onerror="this.closest('figure').remove()"><figcaption>With a mobile goal.</figcaption></figure>
       </div>
     </div>
     <div class="detail-foot"><a href="#harmonic-drive">Previous: Harmonic drive</a><span></span></div>
