@@ -111,7 +111,8 @@
   footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; padding-top: 24px; padding-bottom: 48px; }
   footer .links a { margin-right: 20px; }
   footer .fine { color: var(--graphite); font-size: 14px; }
-
+  .copy { font: inherit; font-size: 14px; background: none; border: 1.5px solid var(--ink); color: var(--ink); padding: 2px 10px; margin-right: 20px; cursor: pointer; }
+  
   /* ---------- Project detail (dialog) ---------- */
   dialog {
     border: none;
@@ -178,8 +179,7 @@
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
         <a href="resume.pdf">Resume</a>
-        <a href="mailto:ben.j.rohu@gmail.com">Email</a>
-      </nav>
+        <a href="#contact">Email</a>      </nav>
     </div>
     <!-- Edit this sentence however you like -->
     <p class="tagline">Second-year mechanical engineering student at UBC. <b>Looking for a 4 or 8 month co-op starting May 2027.</b></p>
@@ -304,10 +304,11 @@
   </div>
 </main>
 
-<footer>
+<footer id="contact">
   <div class="wrap">
     <div class="links">
       <a href="mailto:ben.j.rohu@gmail.com">ben.j.rohu@gmail.com</a>
+      <button type="button" class="copy" onclick="navigator.clipboard.writeText('ben.j.rohu@gmail.com'); this.textContent='Copied';">Copy email</button>
       <a href="https://www.linkedin.com/in/ben-rohu">LinkedIn</a>
       <a href="resume.pdf">Resume (PDF)</a>
     </div>
