@@ -56,8 +56,8 @@
 
   /* ---------- Formula Electric feature ---------- */
   .fe { margin-bottom: clamp(64px, 8vw, 112px); }
-  .fe-inner { max-width: 880px; margin: 0 auto; }
-  .fe-pic { display: block; background: var(--mist); aspect-ratio: 3 / 2; overflow: hidden; }
+  .fe-inner { max-width: 1200px; margin: 0 auto; }
+  .fe-pic { display: block; background: var(--mist); aspect-ratio: 2400 / 1143; overflow: hidden; }
   .fe-pic img { width: 100%; height: 100%; object-fit: cover; }
   .fe-pic:hover img { opacity: 0.94; }
   .fe-info { display: grid; grid-template-columns: 1fr 1.5fr; gap: 16px 48px; padding-top: 20px; }
@@ -83,7 +83,7 @@
   .card { grid-column: span 2; text-decoration: none; color: var(--ink); display: block; }
   .card.big { grid-column: span 3; }
   .card .pic { background: var(--mist); aspect-ratio: 4 / 3; overflow: hidden; margin-bottom: 14px; }
-  .card.big .pic { aspect-ratio: 3 / 2; }
+  .card.big .pic { aspect-ratio: 2400 / 1143; }
   .card .pic img { width: 100%; height: 100%; object-fit: cover; }
   .card h3 { font-size: 26px; font-stretch: 75%; font-weight: 700; line-height: 1.15; margin-bottom: 4px; }
   .card.big h3 { font-size: 32px; }
@@ -182,7 +182,7 @@
 <main>
   <section class="wrap fe">
    <div class="fe-inner">
-    <!-- Photo of the car: images/fe-car.jpg, shown at 3:2 (e.g. 3000 x 2000). Other shapes get cropped to fit. -->
+    <!-- Photo of the car: images/fe-car.jpg, 2400 x 1143 (about 2.1:1). Other shapes get cropped to fit. -->
     <a class="fe-pic" href="#formula-electric"><img src="images/fe-car.jpg" alt="UBC Formula Electric car" onerror="this.remove()"></a>
     <div class="fe-info">
       <div>
@@ -200,7 +200,7 @@
   <!--
     PHOTOS go in the images/ folder with exactly these names.
     The first name in each list is the cover photo on the project card.
-      Formula Electric: fe-car.jpg (wide banner), fe-team.jpg, fe-shop.jpg
+      Formula Electric: fe-car.jpg (2400 x 1143 banner), fe-team.jpg, fe-shop.jpg
       Cooling:        cooling-loop.jpg, cooling-before-after.png, cooling-car.jpg
       Catch can:      catch-can.jpg, catch-can-cad.png, catch-can-lid.jpg
       Harmonic drive: harmonic-drive.jpg, harmonic-drive-exploded.png, flexspline.jpg
