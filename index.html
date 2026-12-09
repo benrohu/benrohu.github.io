@@ -368,9 +368,9 @@
         <p>Our previous car had a single liquid cooling loop for both our motors and inverters. Benchtop testing of the loop showed a very high pressure drop, requiring us to use an additional pump with sub-optimal placement. There was also a risk of overheating our inverters due to their maximum temperature being less than half of the ideal motor operating temperature.</p>
         <h4>Redesign</h4>
         <p>To resolve the overheating risk, I split the loop into two separate cooling loops, one for the motors and one for the inverters. This allows each loop to be tuned to its components, and ensures the inverters stay below their max temperature.</p>
-        <p>To lower the pressure drop, I switched to large inner diameter tubing, removed almost all sharp corners, and added parallel sections of tubing across the motor pairs. Each parallel section halves the pressure drop across each motor sleeve and cools the motors more evenly. Overall, the changes decreased the pressure drop by over 30% from the previous year, so each loop runs on a single pump (three pumps down to two).</p>
+        <p>To lower the pressure drop, I switched to large inner diameter tubing, removed almost all sharp corners, and added parallel sections of tubing across the motor pairs. Each parallel section halves the pressure drop across the motor sleeves and cools the motors more evenly. In total, the changes decreased the pressure drop by over 30% from the previous year, so each loop runs on a single pump (three pumps down to two).</p>
         <h4>Result</h4>
-        <p>Pressure drop and flow rate testing has resulted in very similar values to my calculations and predictions. We have been running the separate loops at different flow rates, based on their requirements, and our software team is now working on adding adaptive flow rates, which the two-loop setup makes possible.</p>
+        <p>Pressure drop and flow rate testing has resulted in very similar values to my calculations and predictions. We have been running the separate loops at different flow rates based on their requirements and our software team is now working on adding adaptive flow rates, which the two-loop setup makes possible.</p>
         <!-- When you have test data, replace this note with the numbers -->
         <p class="note">On-car cooling loop temperature testing is in progress</p>
       </div>
@@ -392,11 +392,11 @@
     <div class="detail-body">
       <div class="detail-text">
         <h4>Design</h4>
-        <p>FSAE requires a catch can to hold any overflow from the cooling system. I designed ours in SolidWorks around the rulebook's volume, mounting and material requirements.</p>
+        <p>FSAE rules require a catch can to collect any overflow from the liquid cooling system. I designed ours in SolidWorks around the required internal capacity, mounting restrictions, and material rules.</p>
         <h4>Manufacturing</h4>
-        <p>The body is 3D-printed in PA12-CF, the lid is waterjet-cut aluminum, and an O-ring seals the joint.</p>
+        <p>The body is 3D-printed in PA12-CF with a concentric print pattern to improve sealing, the lid is waterjet-cut aluminum, an O-ring seals the joint, and a 20 thou aluminuim ring is epoxied to the bottom of the O-ring groove to prevent water from seeping under the O-ring between layer lines.</p>
         <h4>Result</h4>
-        <p>At competition an FSAE technical judge told us it was the most compliant catch can they had inspected. We've since used the same sealing method on other parts of the cooling loop.</p>
+        <p>At the Michigan 2026 competition, an FSAE technical judge told us it was the most compliant catch can inspected. We have since used the same sealing method on other parts of the cooling loop with similar construction.</p>
       </div>
       <div class="photos">
         <figure><img src="images/catch-can.jpg" alt="Finished catch can" onerror="this.closest('figure').remove()"><figcaption>Finished catch can.</figcaption></figure>
