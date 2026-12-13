@@ -523,6 +523,9 @@
     if (d && d.tagName === 'DIALOG') {
       d.showModal();
       d.scrollTop = 0;
+      if (window.goatcounter && window.goatcounter.count) {
+        window.goatcounter.count({ path: 'popup-' + id, title: d.querySelector('h3').textContent, event: true });
+      }
     }
   }
   document.querySelectorAll('dialog').forEach(function (d) {
@@ -541,5 +544,6 @@
   window.addEventListener('hashchange', openFromHash);
   openFromHash();
 </script>
+<script data-goatcounter="https://benrohu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
