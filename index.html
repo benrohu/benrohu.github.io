@@ -207,7 +207,7 @@
         <div class="where">Drivetrain sub-team, September 2025 - Present</div>
       </div>
       <div>
-        <p>A 100+ student team that designs and builds an electric formula-style race car for the international FSAE competition. I am currently a member of the drivetrain subteam, training to become the next lead by April 2027. We work with a quad motor & in-hub planetary gearbox drivetrain system, liquid cooling loops, and component enclosures.</p>
+        <p>A 100+ student team that designs and builds an electric formula-style race car for the international FSAE competition. I am currently a member of the drivetrain sub-team, training to become the next lead by April 2027. We work with a quad motor & in-hub planetary gearbox drivetrain system, liquid cooling loops, and component enclosures.</p>
         <a href="#formula-electric">Read more</a>
       </div>
     </div>
@@ -219,6 +219,7 @@
     The first name in each list is the cover photo on the project card.
       Formula Electric: fe-car.jpg (2400 x 1143 banner), fe-team.jpg, fe-shop.jpg
       Cooling:        cooling-car.jpg (card cover), cooling-loop.jpg, cooling-radiator.jpg
+      Cooling tests:  cooling-test-open.jpg (card cover), cooling-test-closed.jpg, cooling-test-cad.jpg, cooling-test-cad-lid.jpg, cooling-test-graph.png
       Catch can:      catch-can.jpg, catch-can-cad.jpg, catch-can-chassis.jpg
       Fill valve:     fill-valve.jpg (card cover), fill-valve-modes.jpg, fill-valve-render.jpg, fill-valve-section.jpg
       Mill:           mill.jpg, mill-back.jpg
@@ -231,7 +232,7 @@
     <h2>Formula Electric projects</h2>
     <div class="grid">
 
-      <a class="card" href="#cooling">
+      <a class="card big" href="#cooling">
         <div class="pic"><img src="images/cooling-car.jpg" alt="" onerror="this.remove()"></div>
         <h3>Drivetrain Cooling System Redesign</h3>
         <div class="where">UBC Formula Electric, 2025</div>
@@ -239,7 +240,15 @@
         <span class="more">Read more</span>
       </a>
 
-      <a class="card" href="#catch-can">
+      <a class="card big" href="#cooling-testing">
+        <div class="pic"><img src="images/cooling-test-open.jpg" alt="" onerror="this.remove()"></div>
+        <h3>Cooling Loop Testing</h3>
+        <div class="where">UBC Formula Electric, 2026, in progress</div>
+        <p>A self-contained, battery-powered data logger that records 10 sensors, built to test the redesigned cooling loops on the car.</p>
+        <span class="more">Read more</span>
+      </a>
+
+      <a class="card big" href="#catch-can">
         <div class="pic"><img src="images/catch-can.jpg" alt="" onerror="this.remove()"></div>
         <h3>Coolant Catch Can</h3>
         <div class="where">UBC Formula Electric, 2026</div>
@@ -247,7 +256,7 @@
         <span class="more">Read more</span>
       </a>
 
-      <a class="card" href="#fill-valve">
+      <a class="card big" href="#fill-valve">
         <div class="pic"><img src="images/fill-valve-render.jpg" alt="" onerror="this.remove()"></div>
         <h3>In-Line Fill Valve</h3>
         <div class="where">UBC Formula Electric, 2026, in progress</div>
@@ -348,9 +357,9 @@
         <p>I designed and manufactured a catch can to collect overflow from our cooling loops due to thermal expansion. The catch can was recognized by an FSAE technical judge as being the most rules-compliant inspected at competition.</p>
         <p class="split"><span><a href="#fill-valve">In-Line Fill Valve.</a></span><span><b> Septuna</b></span></p>
         <p>I am designing a machined valve to replace our current swirl pots, allowing for all air to be removed from the system during filling.</p>
-        <p class="split"><span><b>Inverter Relocation. </span><span>Septuna</b></span></p>
-        <p>I coordinated the relocation of the car's second-largest enclosure to accommodate changes to our battery pack, working with many members across multiple subteams.</p>
-        <p class="split"><span><b>Testing. </span><span>Hexray → Septuna</b></span></p>
+        <p class="split"><span><b>Inverter Relocation.</b></span><span><b>Septuna</b></span></p>
+        <p>I coordinated the relocation of the car's second-largest enclosure to accommodate changes to our battery pack, working with many members across multiple sub-teams.</p>
+        <p class="split"><span><a href="#cooling-testing">Cooling Loop Testing.</a></span><span><b>Hexray → Septuna</b></span></p>
         <p>I am currently working on validating my cooling loop redesign through benchtop and on-car testing of pressure drop, flow rate, and temperature.</p>
       </div>
       <div class="photos">
@@ -375,18 +384,48 @@
         <p>Our previous car had a single liquid cooling loop for both our motors and inverters. Benchtop testing of the loop showed a very high pressure drop, requiring us to use an additional pump with sub-optimal placement. There was also a risk of overheating our inverters due to their maximum temperature being less than half of the ideal motor operating temperature.</p>
         <h4>Redesign</h4>
         <p>To resolve the overheating risk, I split the loop into two separate cooling loops, one for the motors and one for the inverters. This allows each loop to be tuned to its components, and ensures the inverters stay below their max temperature.</p>
-        <p>To lower the pressure drop, I switched to large inner diameter tubing, removed almost all sharp corners, and added parallel sections of tubing across the motor pairs. Each parallel section halves the pressure drop across the motor sleeves and cools the motors more evenly. In total, the changes decreased the pressure drop by over 30% from the previous year, so each loop runs on a single pump (three pumps down to two).</p>
+        <p>To lower the pressure drop, I switched to larger inner diameter tubing, removed almost all sharp corners, and added parallel sections of tubing across the motor pairs. Each parallel section halves the pressure drop across the motor sleeves and cools the motors more evenly. In total, the changes decreased the pressure drop by over 30% from the previous year, so each loop runs on a single pump (three pumps down to two).</p>
         <h4>Result</h4>
         <p>Pressure drop and flow rate testing has resulted in very similar values to my calculations and predictions. We have been running the separate loops at different flow rates based on their requirements and our software team is now working on adding adaptive flow rates, which the two-loop setup makes possible.</p>
         <!-- When you have test data, replace this note with the numbers -->
-        <p class="note">On-car cooling loop temperature testing is in progress</p>
+        <p class="note">On-car temperature testing is in progress. <a href="#cooling-testing">See how I am testing it.</a></p>
       </div>
       <div class="photos">
         <figure><img src="images/cooling-car.jpg" alt="Cooling system installed on the car" onerror="this.closest('figure').remove()"><figcaption>Cooling system installed on the car.</figcaption></figure>
         <figure style="grid-column: 1 / -1"><img src="images/cooling-loop.jpg" alt="Cooling loop layout" onerror="this.closest('figure').remove()"><figcaption>Motor and inverter loop layouts.</figcaption></figure>
         <figure style="grid-column: 1 / -1; width: 75%; justify-self: center;"><img src="images/cooling-radiator.jpg" alt="Pump, radiator and coolant lines on the car" onerror="this.closest('figure').remove()"><figcaption>Pump, radiator and coolant lines on the car.</figcaption></figure>      </div>
     </div>
-    <div class="detail-foot"><a href="#formula-electric">Previous: UBC Formula Electric</a><a href="#catch-can">Next: Coolant catch can</a></div>
+    <div class="detail-foot"><a href="#formula-electric">Previous: UBC Formula Electric</a><a href="#cooling-testing">Next: Cooling loop testing</a></div>
+  </div>
+</dialog>
+
+<dialog id="cooling-testing" aria-labelledby="cooling-testing-t">
+  <div class="detail">
+    <div class="detail-top">
+      <div><h3 id="cooling-testing-t">Cooling loop testing</h3><div class="where">UBC Formula Electric, 2026, in progress</div></div>
+      <button class="close" type="button">Close</button>
+    </div>
+    <div class="detail-body">
+      <div class="detail-text">
+        <h4>Goal</h4>
+        <p>After <a href="#cooling">redesigning the cooling system</a>, I needed to check that the new motor and inverter loops perform the way I calculated. That means measuring flow rate, pressure drop, and temperature on the car itself.</p>
+        <h4>Data logger</h4>
+        <p>I built a standalone, Arduino-based system that reads 10 sensors and saves the data to a CSV file on a microSD card. It runs on its own battery pack, so it does not rely on any of the car's electronics.</p>
+        <h4>Enclosure</h4>
+        <p>I designed and 3D printed an enclosure to hold the Arduino, microSD card reader, breadboard, and battery pack. Each component is either screwed in or press-fit into its own slot to keep it secure during testing.</p>
+        <h4>Results so far</h4>
+        <p>I have collected flow rate and pressure drop data, and the values are very similar to my calculations. The test plan, setup, code, and results are all documented on the team's Confluence so that other members can follow and repeat the tests.</p>
+        <p class="note">Temperature testing is next. The system is set up and ready for the car's next driving day.</p>
+      </div>
+      <div class="photos">
+        <figure style="grid-column: 1 / -1"><img src="images/cooling-test-open.jpg" alt="Data logger on the car with the lid off" onerror="this.closest('figure').remove()"><figcaption>Data logger mounted on the car, lid off.</figcaption></figure>
+        <figure style="grid-column: 1 / -1"><img src="images/cooling-test-closed.jpg" alt="Data logger on the car with the lid on" onerror="this.closest('figure').remove()"><figcaption>Lid on, with the sensor wires exiting through the enclosure.</figcaption></figure>
+        <figure><img src="images/cooling-test-cad.jpg" alt="CAD model of the enclosure with the lid off" onerror="this.closest('figure').remove()"><figcaption>SolidWorks model, lid off.</figcaption></figure>
+        <figure><img src="images/cooling-test-cad-lid.jpg" alt="CAD model of the enclosure with the lid on" onerror="this.closest('figure').remove()"><figcaption>SolidWorks model, lid on.</figcaption></figure>
+        <figure style="grid-column: 1 / -1"><img src="images/cooling-test-graph.png" alt="Graph of pressure drop in psi against flow rate in litres per minute" onerror="this.closest('figure').remove()"><figcaption>Sample pressure drop and flow rate data from the logger.</figcaption></figure>
+      </div>
+    </div>
+    <div class="detail-foot"><a href="#cooling">Previous: Cooling system redesign</a><a href="#catch-can">Next: Coolant catch can</a></div>
   </div>
 </dialog>
 
@@ -401,7 +440,7 @@
         <h4>Design</h4>
         <p>FSAE rules require a catch can to collect any overflow from the liquid cooling system. I designed ours in SolidWorks around the required internal capacity, mounting restrictions, and material rules.</p>
         <h4>Manufacturing</h4>
-        <p>The body is 3D-printed in PA12-CF with a concentric print pattern to improve sealing, the lid is waterjet-cut aluminum, an O-ring seals the joint, and a 20 thou aluminuim ring is epoxied to the bottom of the O-ring groove to prevent water from seeping under the O-ring between layer lines.</p>
+        <p>The body is 3D-printed in PA12-CF with a concentric print pattern to improve sealing, the lid is waterjet-cut aluminum, an O-ring seals the joint, and a 20 thou aluminum ring is epoxied to the bottom of the O-ring groove to prevent water from seeping under the O-ring between layer lines.</p>
         <h4>Result</h4>
         <p>At the Michigan 2026 competition, an FSAE technical judge said it was the most compliant catch can inspected. We have since used the same sealing method on other parts of the cooling loop with similar construction.</p>
       </div>
@@ -411,7 +450,7 @@
         <figure><img src="images/catch-can-chassis.png" alt="Catch can CAD placed in the chassis" onerror="this.closest('figure').remove()"><figcaption>Placed in the chassis CAD.</figcaption></figure>
       </div>
     </div>
-    <div class="detail-foot"><a href="#cooling">Previous: Cooling system redesign</a><a href="#fill-valve">Next: In-line fill valve</a></div>
+    <div class="detail-foot"><a href="#cooling-testing">Previous: Cooling loop testing</a><a href="#fill-valve">Next: In-line fill valve</a></div>
   </div>
 </dialog>
 
@@ -453,13 +492,13 @@
     <div class="detail-body">
       <div class="detail-text">
         <h4>Goal</h4>
-        <p>I am making a mini CNC milling machine capable of cutting wood and plastic. Each axis will have the option to be controlled manually or by a stepper motor. It will be made using some motion parts from an old 3d printer and combining them in new ways with a fully custom frame and new components.</p>
+        <p>I am making a mini CNC milling machine capable of cutting wood and plastic. Each axis will have the option to be controlled manually or by a stepper motor. It will be made using some motion parts from an old 3D printer and combining them in new ways with a fully custom frame and new components.</p>
         <h4>Current Design</h4>
-        <p>The frame will be made of 30x30 aluminum extrusions and water-jet cut 6061 & 5052 aluminum sheet metal. Each axis runs on a lead screw driven by a NEMA 17 stepper or manual input and is guided by two linear rods.</p>
+        <p>The frame will be made of 30x30 aluminum extrusions and waterjet-cut 6061 &amp; 5052 aluminum sheet metal. Each axis runs on a lead screw driven by a NEMA 17 stepper or manual input and is guided by two linear rods.</p>
         <p>I am using a router that I already own as the spindle to keep costs down. However, the router is quite heavy and must be held far from the vertical carrier, so it will require additional support. To solve this issue, I am planning to use constant force springs to counterbalance the router's weight and take load off the motor.</p>
         <h4>Next Steps</h4>
         <p>Each axis will have a digital distance readout mounted on the side of the vertical frame (brackets shown in CAD). This will allow me to make precise cuts and make functional parts with the mill.</p>
-        <p class="note">Still in progress. I am currently designing and prototyping</p>
+        <p class="note">Still in progress. I am currently designing and prototyping.</p>
       </div>
       <div class="photos">
         <figure style="grid-column: 1 / -1"><img src="images/mill-prototype.jpg" alt="Current Prototype" onerror="this.closest('figure').remove()"><figcaption>Current Prototype.</figcaption></figure>
@@ -484,7 +523,7 @@
       <h4>Design</h4>
       <p>Every part except the fasteners is 3D printed, yet the gearbox maintains minimal backlash.</p>
       <h4>Iteration</h4>
-      <p>On my first prototype, there was not enough flexspline deformation to mesh properly with the circular spline. After inspecting the design, I found the cause to be the problem to be its wall thickness and the stiffness of PLA. Thinning the wall and switching to PETG, a more flexible and fatigue-resistant filament, fixed the issue.</p>
+      <p>On my first prototype, there was not enough flexspline deformation to mesh properly with the circular spline. After inspecting the design, I found the cause to be its wall thickness and the stiffness of PLA. Thinning the wall and switching to PETG, a more flexible and fatigue-resistant filament, fixed the issue.</p>
       </div>
       <div class="photos">
         <figure><img src="images/harmonic-drive-cover.jpg" alt="Harmonic drive gearbox" onerror="this.closest('figure').remove()"><figcaption>Printed gearbox on a NEMA 17.</figcaption></figure>
@@ -505,7 +544,7 @@
     <div class="detail-body">
       <div class="detail-text">
         <h4>Design and prototype</h4>
-        <p>I did all CAD for the robot, from the first concept to the final design, and built the first working prototype independantly, testing the subsystems and finding weak points.</p>
+        <p>I did all CAD for the robot, from the first concept to the final design, and built the first working prototype independently, testing the subsystems and finding weak points.</p>
         <h4>Competition</h4>
         <p>The final robot was made in collaboration with my team. At the competition, we won the PYRS Design Award, placed first of 60 in qualifying, and reached the quarterfinals.</p>
       </div>
