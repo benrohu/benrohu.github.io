@@ -36,7 +36,8 @@
   a:hover { color: var(--ink); }
   :focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
   img { display: block; width: 100%; height: auto; }
-  .fe-pic, .card .pic, .photos img { border-radius: 6px; }
+  .fe-pic, .card .pic, .photos img, .photos video { border-radius: 6px; }
+  .photos video { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; background: var(--mist); }
 
   .wrap { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); }
 
@@ -501,6 +502,7 @@
         <p class="note">Still in progress. My current prototype uses 3D printed plates in place of sheet metal.</p>
       </div>
       <div class="photos">
+        <figure style="grid-column: 1 / -1"><video src="images/mill-video.mp4" poster="images/mill-video-poster.jpg" muted loop playsinline preload="metadata" aria-label="Mill prototype moving through its axes"></video><figcaption>Prototype in motion.</figcaption></figure>
         <figure style="grid-column: 1 / -1"><img src="images/mill-prototype.jpg" alt="Current Prototype" onerror="this.closest('figure').remove()"><figcaption>Current Prototype.</figcaption></figure>
         <figure style="grid-column: 1 / -1"><img src="images/mill.jpg" alt="Mini CNC mill CAD, front" onerror="this.closest('figure').remove()"><figcaption>SolidWorks model, front.</figcaption></figure>
         <figure style="grid-column: 1 / -1"><img src="images/mill-back.jpg" alt="Mini CNC mill CAD, back" onerror="this.closest('figure').remove()"><figcaption>SolidWorks model, back.</figcaption></figure>
@@ -569,6 +571,12 @@
     if (d && d.tagName === 'DIALOG') {
       d.showModal();
       d.scrollTop = 0;
+      // Start any videos in this pop-up from the beginning
+      d.querySelectorAll('video').forEach(function (v) {
+        v.currentTime = 0;
+        var p = v.play();
+        if (p && p.catch) p.catch(function () {});
+      });
       if (window.goatcounter && window.goatcounter.count) {
         window.goatcounter.count({ path: 'popup-' + id, title: d.querySelector('h3').textContent, event: true });
       }
@@ -576,6 +584,7 @@
   }
   document.querySelectorAll('dialog').forEach(function (d) {
     d.addEventListener('close', function () {
+      d.querySelectorAll('video').forEach(function (v) { v.pause(); });
       if (location.hash === '#' + d.id) history.replaceState(null, '', location.pathname + location.search);
     });
     d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
